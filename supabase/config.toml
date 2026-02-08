@@ -1,0 +1,28 @@
+project_id = "cqcdqvsgiivmgqpforaf"
+
+[functions.predict-winner]
+verify_jwt = true
+
+[functions.generate-bracket]
+verify_jwt = true
+
+[functions.send-sms-notification]
+verify_jwt = true
+
+[functions.export-tournament]
+verify_jwt = true
+
+[functions.simulate-bracket]
+verify_jwt = true
+
+[functions.send-email-notification]
+verify_jwt = false
+
+[functions.send-tournament-reminders]
+verify_jwt = false
+
+[functions.auto-advance-tournament]
+verify_jwt = false
+
+[functions.check-achievements]
+verify_jwt = true
